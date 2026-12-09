@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magav Echad</title>
+<meta name="description" content="Magav Echad: um lugar para tudo o que a Magav faz.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a3d38">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Magav Echad">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="application-name" content="Magav Echad">
+<meta property="og:title" content="Magav Echad">
+<meta property="og:description" content="Um lugar para tudo o que a Magav faz.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://leonardovissoky-ui.github.io/magav-echad/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--verde:#1a3d38;--verde2:#14302c;--teal:#339987;--ouro:#bf945c;--salvia:#96ab9e;--creme:#f4f1ea}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    min-height:100vh;min-height:100dvh;
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:#fff;background:var(--verde);
+    background:radial-gradient(120% 90% at 85% 100%,#23524b 0%,var(--verde) 55%,var(--verde2) 100%);
+    display:flex;flex-direction:column;overflow-x:hidden;position:relative;
+    -webkit-font-smoothing:antialiased;
+  }
+  .aneis{position:fixed;right:-38vmin;bottom:-38vmin;width:110vmin;height:110vmin;pointer-events:none;z-index:0}
+  .aneis span{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--teal);opacity:.55}
+  .aneis span:nth-child(2){inset:13%;border-color:var(--salvia);opacity:.5}
+  .aneis span:nth-child(3){inset:26%;border-color:var(--ouro);opacity:.6}
+  .aneis span:nth-child(4){inset:40%;border:0;background:#266b5f;opacity:.55}
+  main{
+    position:relative;z-index:1;flex:1;width:100%;max-width:560px;margin:0 auto;
+    padding:calc(env(safe-area-inset-top) + 9vh) 28px calc(env(safe-area-inset-bottom) + 32px);
+    display:flex;flex-direction:column;
+  }
+  .logo{width:210px;max-width:62%;height:auto;display:block}
+  .meio{margin-top:auto;margin-bottom:auto;padding:7vh 0}
+  h1{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:clamp(40px,11vw,62px);line-height:1.02;letter-spacing:-.02em}
+  .frase{margin-top:14px;font-size:clamp(17px,4.6vw,21px);color:#dfe8e3;line-height:1.4;font-weight:400}
+  .hebr{margin-top:18px;font-family:Sora,Inter,sans-serif;font-weight:600;color:var(--ouro);font-size:18px;letter-spacing:.02em}
+  .hebr bdi{font-family:Inter,system-ui,sans-serif;font-weight:500}
+  .b{
+    margin-top:38px;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    width:100%;max-width:340px;padding:17px 26px;border-radius:14px;
+    background:var(--creme);color:var(--verde);text-decoration:none;
+    font-family:Sora,Inter,sans-serif;font-weight:600;font-size:17px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .15s ease,box-shadow .15s ease;
+  }
+  .b:hover{transform:translateY(-1px);box-shadow:0 14px 34px rgba(0,0,0,.3)}
+  .b:active{transform:translateY(1px)}
+  .b svg{width:18px;height:18px}
+  .nota{margin-top:16px;font-size:14px;color:var(--salvia);line-height:1.5;max-width:340px}
+  footer{font-size:13px;color:rgba(150,171,158,.85);letter-spacing:.02em}
+  @media (min-width:900px){main{max-width:720px}.logo{width:240px}}
+</style>
+</head>
+<body>
+  <div class="aneis" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <main>
+    <img class="logo" src="logo-branco.png" alt="Grupo Magav" width="1218" height="312">
+    <div class="meio">
+      <h1>Magav Echad</h1>
+      <p class="frase">Um lugar para tudo o que a Magav faz.</p>
+      <p class="hebr">Echad · <bdi lang="he" dir="rtl">אחד</bdi></p>
+      <a class="b" href="https://claude.ai/artifact/PikJCuy1sHXf5hozwJQy6N" rel="noopener">
+        Abrir o Echad
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="nota">Acesso restrito aos sócios. Abre no navegador; entre com a sua conta do Claude.</p>
+    </div>
+    <footer>Grupo Magav · Uso interno</footer>
+  </main>
+</body>
+</html>
